@@ -1,4 +1,6 @@
 * [[Mode|Mode]]
+* [[State|State]]
+* [[Command|Command]]
 
 ```json
 {
