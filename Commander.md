@@ -1,7 +1,0 @@
-```json
-{
-  "modes": [],
-  "states": [],
-  "commands": []
-}
-```
